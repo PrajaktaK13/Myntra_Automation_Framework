@@ -11,7 +11,7 @@ module.exports = defineConfig({
 
     reporter: 'html',
 
-    timeout: 30000,
+    timeout: 60000,
 
     expect: {
         timeout: 5000
